@@ -8,6 +8,14 @@
 
 ![Preview of the tool: reminder composer and appointment record side by side](assets/preview.svg)
 
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+This composer is one of the free business tools we build and maintain in the open. It is the hands-on front door of the scheduling and follow-up work we run as a managed service: the tool shows the rhythm, and the managed version runs the rhythm for the business, across every booking, every day. On the OVIA service map it holds the scheduling seat, beside the quote and invoice chase tool in the same series.
+
+Editions: English (this file) · [Français](README.fr.md) · [Español](README.es.md)
+
 ## What we built
 
 We built this composer for the moment every appointment-based business knows well: the slot is booked, the day is planned around it, and then the client simply does not come — most often because the appointment was forgotten, not refused.
