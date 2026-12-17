@@ -1,6 +1,6 @@
 # Compositeur de rappels de rendez-vous
 
-**Un kit de rappels de rendez-vous trilingue pour les entreprises de services : local d'abord, sans compte, sans abonnement.**
+**Un kit de rappels de rendez-vous pour les entreprises de services, local d'abord, sans compte, sans abonnement : confirmations et rappels écrits en français, anglais et espagnol, interface en 76 langues.**
 
 **Outil en ligne :** https://oviainc.github.io/appointment-reminder-composer/
 
@@ -85,14 +85,14 @@ Avec cet outil, nous :
 
 Les salons, barbiers, cliniques, studios, consultants, gens de métier et petites équipes de services qui fonctionnent par rendez-vous, en particulier les équipes qui servent des clients dans plus d'une langue et qui sont fatiguées de perdre des créneaux réservés par simple oubli, et de réécrire les mêmes rappels depuis zéro.
 
-## Trilingue, correctement
+## Les langues, correctement
 
-L'interface bascule entre **English, Français et Español**. Plus important encore, chaque rendez-vous porte sa propre langue : un client qui reçoit des messages en français reçoit une confirmation en français et des rappels en français, même si nous travaillons en anglais au quotidien. Les modèles de messages sont écrits dans chaque langue, le message de bienvenue de première visite, confirmation, point de contrôle à une semaine, 48 heures, 24 heures, matin même, en route, les quatre relances et essais de re-réservation après absence, la demande de dépôt, le reçu du dépôt, la note d'issue du dépôt, le reçu du solde, les messages de déplacement et d'annulation, le suivi d'après-visite, la vérification du lendemain, la demande d'avis, la demande de recommandation, le rappel, la réactivation, l'avis de changement de personne, l'avis d'annulation de notre côté, l'avis de déplacement de notre côté, l'avis de retard, la note avant de venir et la vérification d'attente, et non passés par une traduction automatique mot à mot.
+L'interface porte **76 langues**, avec English, Français et Español réglés à la main. Plus important encore, chaque rendez-vous porte sa propre langue : un client qui reçoit des messages en français reçoit une confirmation en français et des rappels en français, même si nous travaillons en anglais au quotidien. Les modèles de messages sont écrits dans chaque langue, le message de bienvenue de première visite, confirmation, point de contrôle à une semaine, 48 heures, 24 heures, matin même, en route, les quatre relances et essais de re-réservation après absence, la demande de dépôt, le reçu du dépôt, la note d'issue du dépôt, le reçu du solde, les messages de déplacement et d'annulation, le suivi d'après-visite, la vérification du lendemain, la demande d'avis, la demande de recommandation, le rappel, la réactivation, l'avis de changement de personne, l'avis d'annulation de notre côté, l'avis de déplacement de notre côté, l'avis de retard, la note avant de venir et la vérification d'attente, et non passés par une traduction automatique mot à mot.
 
 ## Comment l'avantage fonctionne
 
 - **Vos données s'accumulent ici.** Chaque client que nous enregistrons, chaque service dans la bibliothèque et chaque rendez-vous dans l'historique rend la prochaine réservation plus rapide. Cet historique croissant et structuré est un coût de changement qu'aucun modèle vierge ne peut égaler.
-- **La profondeur de langue est la niche.** Les outils de planification mondiaux ajoutent souvent les langues comme une mince couche de traduction. Nous avons écrit le flux complet, interface, confirmations, toutes les étapes de rappel, les deux suivis et la demande de dépôt, en anglais, en français et en espagnol dès le départ.
+- **La profondeur de langue est la niche.** Les outils de planification mondiaux ajoutent souvent les langues comme une mince couche de traduction. Nous avons écrit le flux complet, les confirmations, toutes les étapes de rappel, les deux suivis et la demande de dépôt, en anglais, en français et en espagnol dès le départ, et l'interface porte 76 langues.
 - **L'historique se compose.** Chaque message journalisé et chaque résultat enregistré construisent un dossier par client : qui confirme, qui vient et qui ne vient pas. Ce dossier pilote la prochaine étape suggérée sur chaque réservation et le taux d'absence par client, des connaissances sur lesquelles un modèle vierge part de zéro.
 - **Il s'insère dans le flux de travail quotidien.** Confirmer, rappeler et relancer ne sont pas des tâches ponctuelles ; c'est le rythme quotidien d'un calendrier plein. Un outil qui siège dans ce rythme reste.
 - **Les clients le voient.** Chaque confirmation, rappel, fichier calendrier et suivi qu'un client reçoit vient d'ici : les contreparties découvrent le kit par les messages eux-mêmes.

@@ -1,6 +1,6 @@
 # Compositor de recordatorios de citas
 
-**Un kit de recordatorios de citas trilingüe para empresas de servicios: local primero, sin cuenta, sin suscripción.**
+**Un kit de recordatorios de citas para empresas de servicios, local primero, sin cuenta, sin suscripción: confirmaciones y recordatorios escritos en español, inglés y francés, interfaz en 76 idiomas.**
 
 **Herramienta en vivo:** https://oviainc.github.io/appointment-reminder-composer/
 
@@ -85,14 +85,14 @@ Con esta herramienta, nosotros:
 
 Salones, barberías, clínicas, estudios, consultores, oficios y pequeños equipos de servicios que trabajan por citas, especialmente equipos que sirven a clientes en más de un idioma y están cansados de perder huecos reservados por simple olvido, y de reescribir los mismos recordatorios desde cero.
 
-## Trilingüe, como debe ser
+## Idiomas, como debe ser
 
-La interfaz cambia entre **English, Français y Español**. Más importante aún, cada cita lleva su propio idioma: un cliente que recibe mensajes en francés recibe una confirmación en francés y recordatorios en francés, aunque trabajemos en inglés en el día a día. Las plantillas de mensajes están escritas en cada idioma, el mensaje de bienvenida de primera visita, confirmación, control a una semana, 48 horas, 24 horas, misma mañana, voy en camino, los cuatro seguimientos e intentos de re-reserva tras inasistencia, la solicitud de depósito, el recibo del depósito, la nota de destino del depósito, el recibo del saldo, los mensajes de reprogramación y cancelación, el seguimiento post-visita, la verificación del día siguiente, la solicitud de reseña, la solicitud de recomendación, el recuerdo, la reactivación, el aviso de cambio de persona, el aviso de cancelación del negocio, el aviso de cambio de horario del negocio, el aviso de retraso, la nota de antes de venir y la verificación de espera, no pasadas por una traducción automática palabra por palabra.
+La interfaz lleva **76 idiomas**, con English, Français y Español ajustados a mano. Más importante aún, cada cita lleva su propio idioma: un cliente que recibe mensajes en francés recibe una confirmación en francés y recordatorios en francés, aunque trabajemos en inglés en el día a día. Las plantillas de mensajes están escritas en cada idioma, el mensaje de bienvenida de primera visita, confirmación, control a una semana, 48 horas, 24 horas, misma mañana, voy en camino, los cuatro seguimientos e intentos de re-reserva tras inasistencia, la solicitud de depósito, el recibo del depósito, la nota de destino del depósito, el recibo del saldo, los mensajes de reprogramación y cancelación, el seguimiento post-visita, la verificación del día siguiente, la solicitud de reseña, la solicitud de recomendación, el recuerdo, la reactivación, el aviso de cambio de persona, el aviso de cancelación del negocio, el aviso de cambio de horario del negocio, el aviso de retraso, la nota de antes de venir y la verificación de espera, no pasadas por una traducción automática palabra por palabra.
 
 ## Cómo funciona la ventaja
 
 - **Tus datos se acumulan aquí.** Cada cliente que guardamos, cada servicio en la biblioteca y cada cita en el historial hace la próxima reserva más rápida. Ese historial creciente y estructurado es un costo de cambio que ninguna plantilla en blanco puede igualar.
-- **La profundidad de idioma es el nicho.** Las herramientas globales de planificación a menudo añaden idiomas como una capa fina de traducción. Escribimos el flujo completo, interfaz, confirmaciones, todos los pasos de recordatorio, ambos seguimientos y la solicitud de depósito, en inglés, francés y español desde el principio.
+- **La profundidad de idioma es el nicho.** Las herramientas globales de planificación a menudo añaden idiomas como una capa fina de traducción. Escribimos el flujo completo, las confirmaciones, todos los pasos de recordatorio, ambos seguimientos y la solicitud de depósito, en inglés, francés y español desde el principio, y la interfaz lleva 76 idiomas.
 - **El historial se compone.** Cada mensaje registrado y cada resultado grabado construye un registro por cliente de quién confirma, quién viene y quién no. Ese registro impulsa el siguiente paso sugerido en cada reserva y la tasa de inasistencia por cliente, conocimiento sobre el que una plantilla en blanco empieza desde cero.
 - **Se incrusta en el flujo de trabajo diario.** Confirmar, recordar y hacer seguimiento no son tareas únicas; son el ritmo diario de llevar un calendario lleno. Una herramienta que se sienta en ese ritmo permanece.
 - **Los clientes lo ven.** Cada confirmación, recordatorio, archivo de calendario y seguimiento que un cliente recibe vino de aquí: las contrapartes descubren el kit a través de los mensajes mismos.

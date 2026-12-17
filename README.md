@@ -1,6 +1,6 @@
 # Appointment Reminder Composer
 
-**A trilingual appointment reminder kit for service businesses, local-first, no account, no subscription.**
+**A local-first appointment reminder kit for service businesses: confirmations and reminders written in English, French and Spanish, an interface in 76 languages, no account, no subscription.**
 
 **Live tool:** https://oviainc.github.io/appointment-reminder-composer/
 
@@ -85,14 +85,14 @@ With this tool, we:
 
 Salons, barbers, clinics, studios, consultants, trades, and small service teams who work by appointment, especially teams who serve clients in more than one language and are tired of losing booked slots to simple forgetting, and of rewriting the same reminders from scratch.
 
-## Trilingual, properly
+## Languages, properly
 
-The interface switches between **English, Français, and Español**. More importantly, each appointment carries its own language: a client who receives French messages gets a French confirmation and French reminders, even if we work in English day to day. The message templates are written in each language, the first-visit welcome, confirmation, the one-week check-in, 48-hour, 24-hour, morning-of, on-the-way, all four post-no-show follow-ups and rebook tries, the deposit request, the deposit receipt, the deposit outcome note, the balance receipt, the rescheduled and cancellation messages, the post-visit follow-up, the post-visit check-in, the review request, the referral request, the recall, the win-back, the person-change notice, the business-cancellation notice, the business time-change notice, the running-late notice, the before-you-come note, and the waiting check, not passed through word-for-word machine translation.
+The interface carries **76 languages**, with English, Français, and Español hand-set. More importantly, each appointment carries its own language: a client who receives French messages gets a French confirmation and French reminders, even if we work in English day to day. The message templates are written in each language, the first-visit welcome, confirmation, the one-week check-in, 48-hour, 24-hour, morning-of, on-the-way, all four post-no-show follow-ups and rebook tries, the deposit request, the deposit receipt, the deposit outcome note, the balance receipt, the rescheduled and cancellation messages, the post-visit follow-up, the post-visit check-in, the review request, the referral request, the recall, the win-back, the person-change notice, the business-cancellation notice, the business time-change notice, the running-late notice, the before-you-come note, and the waiting check, not passed through word-for-word machine translation.
 
 ## How the moat works
 
 - **Your data accumulates here.** Every client we save, every service in the library, and every appointment in the history makes the next booking faster. That growing, structured history is a switching cost no blank template can match.
-- **Language depth is the niche.** Global scheduling tools often add languages as a thin translation layer. We wrote the full workflow, interface, confirmations, all the reminder steps, both follow-ups, and the deposit request, in English, French, and Spanish from the start.
+- **Language depth is the niche.** Global scheduling tools often add languages as a thin translation layer. We wrote the full workflow, confirmations, all the reminder steps, both follow-ups, and the deposit request, in English, French, and Spanish from the start, and the interface carries 76 languages.
 - **The history compounds.** Every logged message and every recorded outcome builds a per-client record of who confirms, who comes, and who does not. That record drives the suggested next step on every booking and the per-client no-show rate, knowledge a blank template starts from zero on.
 - **It embeds in the daily workflow.** Confirming, reminding, and following up are not one-off tasks; they are the daily rhythm of running a full calendar. A tool that sits in that rhythm stays.
 - **Clients see it.** Every confirmation, reminder, calendar file, and follow-up a client receives came from here, counterparties discover the kit through the messages themselves.
