@@ -1,12 +1,10 @@
 # Compositeur de rappels de rendez-vous
 
-**Un kit de rappels de rendez-vous pour les entreprises de services, local d'abord, sans compte, sans abonnement : confirmations et rappels écrits en français, anglais et espagnol, interface en 76 langues.**
-
-**Outil en ligne :** https://oviainc.github.io/appointment-reminder-composer/
-
-![Flux de travail : réserver, confirmer, rappeler, se présenter](assets/workflow.svg)
+Le Compositeur de rappels de rendez-vous écrit des confirmations et des rappels en français, anglais et espagnol pour les entreprises de services sur rendez-vous, afin que moins de créneaux réservés se perdent par simple oubli.
 
 ![Aperçu de l'outil : compositeur de rappels et fiche de rendez-vous côte à côte](assets/preview.svg)
+
+**Essayez-le :** https://oviainc.github.io/appointment-reminder-composer/
 
 ## OVIA Inc Studio Lab
 
