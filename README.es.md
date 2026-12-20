@@ -1,12 +1,10 @@
 # Compositor de recordatorios de citas
 
-**Un kit de recordatorios de citas para empresas de servicios, local primero, sin cuenta, sin suscripción: confirmaciones y recordatorios escritos en español, inglés y francés, interfaz en 76 idiomas.**
-
-**Herramienta en vivo:** https://oviainc.github.io/appointment-reminder-composer/
-
-![Flujo de trabajo: reservar, confirmar, recordar, presentarse](assets/workflow.svg)
+El Compositor de recordatorios de citas escribe confirmaciones y recordatorios en español, inglés y francés para empresas de servicios con cita previa, para que se pierdan menos turnos reservados por un simple olvido.
 
 ![Vista previa de la herramienta: compositor de recordatorios y ficha de cita lado a lado](assets/preview.svg)
+
+**Pruébelo:** https://oviainc.github.io/appointment-reminder-composer/
 
 ## OVIA Inc Studio Lab
 
