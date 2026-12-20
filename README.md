@@ -1,12 +1,10 @@
 # Appointment Reminder Composer
 
-**A local-first appointment reminder kit for service businesses: confirmations and reminders written in English, French and Spanish, an interface in 76 languages, no account, no subscription.**
-
-**Live tool:** https://oviainc.github.io/appointment-reminder-composer/
-
-![Workflow: book, confirm, remind, show up](assets/workflow.svg)
+Appointment Reminder Composer writes confirmations and reminders in English, French and Spanish for appointment-based service businesses, so fewer booked slots are lost to forgetting.
 
 ![Preview of the tool: reminder composer and appointment record side by side](assets/preview.svg)
+
+**Try it:** https://oviainc.github.io/appointment-reminder-composer/
 
 ## OVIA Inc Studio Lab
 
